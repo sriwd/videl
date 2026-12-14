@@ -21,6 +21,8 @@ Fungsi dan manfaat mengenal MTabrani adalah trading bisa dilakukan tanpa menggun
 6. Terbang, Terjun, Merayap
 7. Landasan tinggi, atas, neto, bawah, rendah
 8. Besok Selasa Wage tanggal 8 Desember 2026 kita mulai praktek bisnis minyak goreng
+9. 12 Membuat proposal usaha gorengan, 14 gagal kerjasama lahan
+10. 14 Des 2026 dapat ide cara membaca GT, Kaki Tangan Badan. Kaki untuk bawah, Tangan untuk atas, Badan untuk Neto.
 
    https://www.gutenberg.org/ebooks/4359 Pasar Uang Abstrak
 Tahun 2026 membanguntim trading dengan target 4% perhari, modal awal 1jt bisa sampai menjadi $1400 pada bulan juli 2026.
