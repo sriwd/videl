@@ -28,3 +28,6 @@ Fungsi dan manfaat mengenal MTabrani adalah trading bisa dilakukan tanpa menggun
 Tahun 2026 membanguntim trading dengan target 4% perhari, modal awal 1jt bisa sampai menjadi $1400 pada bulan juli 2026.
 
 "Kesuksesan adalah 20% keterampilan dan 80% strategi. Anda mungkin tahu bagaimana cara untuk sukses, tetapi yang lebih penting, apa rencana Anda untuk sukses?"
+
+# Strategi Trading Warvida (STW)
+1. Seri A, yaitu mengikuti arah H4, H1, M30, dan M15 (16 Des 2026 setelah mengikuti melanggar, ketika melanggar minus 50%. Dari 700 menjadi 350an)
