@@ -31,3 +31,4 @@ Tahun 2026 membanguntim trading dengan target 4% perhari, modal awal 1jt bisa sa
 
 # Strategi Trading Warvida (STW)
 1. Seri A, yaitu mengikuti arah H4, H1, M30, dan M15 (16 Des 2026 setelah mengikuti melanggar, ketika melanggar minus 50%. Dari 700 menjadi 350an)
+2. Seri Pemula, ikuti GT besar
