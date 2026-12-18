@@ -24,6 +24,7 @@ Fungsi dan manfaat mengenal MTabrani adalah trading bisa dilakukan tanpa menggun
 9. 12 Membuat proposal usaha gorengan, 14 gagal kerjasama lahan
 10. 14 Des 2026 dapat ide cara membaca GT, Kaki Tangan Badan. Kaki untuk bawah, Tangan untuk atas, Badan untuk Neto.
 11. 18 Des 2026 hari jumat, fokus trading dan memperbaiki proposal trading.
+12. 19 Des 2026 hari sabtu, ekuitas sudah 1026 cent.
 
    https://www.gutenberg.org/ebooks/4359 Pasar Uang Abstrak
 Tahun 2026 membanguntim trading dengan target 4% perhari, modal awal 1jt bisa sampai menjadi $1400 pada bulan juli 2026.
